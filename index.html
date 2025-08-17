@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch the Color Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hud">
+    <div class="hud-box">Score: <span id="score">0</span></div>
+    <div class="hud-box">Level: <span id="level">1</span></div>
+    <div class="hud-box">Lives: <span id="lives">10</span></div>
+    <div class="hud-box">Target: <span id="targetColor"></span></div>
+  </div>
+
+  <div class="game-container">
+    <canvas id="gameCanvas"></canvas>
+  </div>
+
+  <div class="controls">
+    <div class="button-row">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="muteBtn">Mute</button>
+    </div>
+    <div class="move-row">
+      <button id="leftBtn">⬅️</button>
+      <button id="rightBtn">➡️</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="catchSound">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c7a6fa56b7.mp3?filename=correct-2-46134.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="failSound">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_67a5c3f6f2.mp3?filename=error-126627.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
